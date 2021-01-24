@@ -21,6 +21,10 @@ output_as_json = json.loads(output)
 
 The output format is:
 
+**Important Notes**:
+* The key is the hash used.
+* The list is ordered from most popular to least popular.
+
 ```json
 {
   "5f4dcc3b5aa765d61d8327deb882cf99": [
