@@ -1,5 +1,8 @@
 # Colour Scheme
 Our colour scheme was hand-selected with the help of a designer to be accessible and informative.
+
+Update: [our colour scheme changed in #11](https://github.com/HashPals/Name-That-Hash/issues/11)
+
 ![](https://github.com/HashPals/Name-That-Hash/blob/main/images/colours.png?raw=true)
 
 We also tested against all major forms of colour blindness to make sure it was accessible.
