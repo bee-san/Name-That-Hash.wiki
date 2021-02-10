@@ -21,10 +21,10 @@ output_as_json = json.loads(output)
 
 # JSON Input
 
-Pass a dictionary with `{"Base64": True}` to the API to have it decode all inputs as Base64, like:
+Pass a dictionary with `{"base64": True}` to the API to have it decode all inputs as Base64, like:
 
 ```
-output = runner.api_return_hashes_as_json(hashes, {"Base64": True})
+output = runner.api_return_hashes_as_json(hashes, {"base64": True})
 ```
 
 # Output Format
