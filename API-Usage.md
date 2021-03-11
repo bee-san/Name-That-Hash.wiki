@@ -19,6 +19,19 @@ import json
 output_as_json = json.loads(output)
 ```
 
+You can also return it as a Python dictionary:
+
+```py
+# api_return_hashes_as_dict
+
+from name_that_hash import runner
+hashes = ["5f4dcc3b5aa765d61d8327deb882cf99", "a6105c0a611b41b08f1209506350279e"] # Your hashes must be a list of hashes
+
+output = runner.api_return_hashes_as_dict(hashes)
+
+print(output)
+```
+
 # JSON Input
 
 Pass a dictionary with `{"base64": True}` to the API to have it decode all inputs as Base64, like:
