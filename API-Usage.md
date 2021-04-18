@@ -573,6 +573,3 @@ The output format is:
   ]
 }
 ```
-
-The key is the hash used.
-
