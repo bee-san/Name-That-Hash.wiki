@@ -36,7 +36,8 @@ print(output)
 
 Pass a dictionary with `{"base64": True}` to the API to have it decode all inputs as Base64, like:
 
-```
+```py
+from name_that_hash import runner
 output = runner.api_return_hashes_as_json(hashes, {"base64": True})
 ```
 
@@ -44,7 +45,8 @@ output = runner.api_return_hashes_as_json(hashes, {"base64": True})
 
 Don't want to be spammed with a lost of possible types? Get only the popular ones by adding `{"popular_only":True}` to the API call, like:
 
-```
+```py
+from name_that_hash import runner
 output = runner.api_return_hashes_as_json(hashes, {"popular_only": True})
 ```
 
