@@ -38,7 +38,11 @@ Pass a dictionary with `{"base64": True}` to the API to have it decode all input
 
 ```py
 from name_that_hash import runner
+hashes = ["5f4dcc3b5aa765d61d8327deb882cf99", "a6105c0a611b41b08f1209506350279e"] # Your hashes must be a list of hashes
+
 output = runner.api_return_hashes_as_json(hashes, {"base64": True})
+
+print(output)
 ```
 
 # Popular only 
@@ -47,7 +51,11 @@ Don't want to be spammed with a lost of possible types? Get only the popular one
 
 ```py
 from name_that_hash import runner
+hashes = ["5f4dcc3b5aa765d61d8327deb882cf99", "a6105c0a611b41b08f1209506350279e"] # Your hashes must be a list of hashes
+
 output = runner.api_return_hashes_as_json(hashes, {"popular_only": True})
+
+print(output)
 ```
 
 # Output Format
