@@ -40,6 +40,14 @@ Pass a dictionary with `{"base64": True}` to the API to have it decode all input
 output = runner.api_return_hashes_as_json(hashes, {"base64": True})
 ```
 
+# Popular only 
+
+Don't want to be spammed with a lost of possible types? Get only the popular ones by adding `{"popular_only":True}` to the API call, like:
+
+```
+output = runner.api_return_hashes_as_json(hashes, {"popular_only": True})
+```
+
 # Output Format
 The output format is:
 
