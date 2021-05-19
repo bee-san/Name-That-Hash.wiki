@@ -50,8 +50,6 @@ print(output)
 Don't want to be spammed with a lost of possible types? Get only the popular ones by adding `{"popular_only":True}` to the API call, like:
 
 ```py
-# api_return_hashes_as_json
-
 from name_that_hash import runner
 hashes = ["5f4dcc3b5aa765d61d8327deb882cf99", "a6105c0a611b41b08f1209506350279e"] # Your hashes must be a list of hashes
 
