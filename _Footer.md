@@ -1,0 +1,1 @@
+This is very efficeint Hash Identifier, strongly recommanded.
